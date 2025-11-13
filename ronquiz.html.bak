@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>English Practice Questions</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .question {
+      margin-bottom: 20px;
+    }
+    .answer {
+      font-weight: bold;
+      color: green;
+    }
+  </style>
+</head>
+<body>
+  <h1>English Practice Questions</h1>
+  <!-- Question 1 -->
+  <div class="question">
+    <p>1. If I ____ (study) harder, I would pass the exam.</p>
+    <p>Answer: studied</p>
+    <p>Explanation: This is a conditional sentence using the past simple tense to express a hypothetical situation.</p>
+  </div>
+  <!-- Question 2 -->
+  <div class="question">
+    <p>2. What's the difference between "affect" and "effect"?</p>
+    <p>Answer: Affect is a verb, effect is a noun</p>
+    <p>Explanation: Affect is a verb meaning to influence, while effect is a noun meaning a result.</p>
+  </div>
+  <!-- Questions 3-19 -->
+  <div class="question">
+    <p>3. I'm going to the store. ____ you like anything?</p>
+    <p>Answer: Do</p>
+    <p>Explanation: This is a question using the present simple tense to offer something.</p>
+  </div>
+  <div class="question">
+    <p>4. By the time I ____ (finish) my homework, it was midnight.</p>
+    <p>Answer: had finished</p>
+    <p>Explanation: This sentence uses the past perfect tense to show an action completed before another action.</p>
+  </div>
+  <div class="question">
+    <p>5. Vocabulary: What does "nuance" mean?</p>
+    <p>Answer: A subtle difference</p>
+    <p>Explanation: Nuance refers to a subtle difference or shade of meaning.</p>
+  </div>
+  <div class="question">
+    <p>6. If it ____ (rain), we would stay indoors.</p>
+    <p>Answer: rained</p>
+    <p>Explanation: This is a conditional sentence using the past simple tense to express a hypothetical situation.</p>
+  </div>
+  <div class="question">
+    <p>7. I'm interested ____ learning more about history.</p>
+    <p>Answer: in</p>
+    <p>Explanation: The correct preposition to use with "interested" is "in".</p>
+  </div>
+  <div class="question">
+    <p>8. The book ____ by J.K. Rowling is very popular.</p>
+    <p>Answer
